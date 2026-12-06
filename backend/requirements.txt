@@ -1,0 +1,19 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+SQLAlchemy>=2.0
+PyJWT>=2.8
+bcrypt>=4.1
+PyMuPDF>=1.24
+python-multipart>=0.0.9
+email-validator>=2.1
+python-dotenv>=1.0
+
+# --- اختياري: حسب قاعدة البيانات اللي هتستخدمها (DATABASE_URL) ---
+# pyodbc>=5.0              # SQL Server  (محتاج ODBC Driver 18 على الجهاز)
+# psycopg[binary]>=3.1     # PostgreSQL
+# --- اختياري: تشابه دلالي حقيقي (EMBEDDING_BACKEND=sbert) ---
+# sentence-transformers>=2.7
+
+# --- للاختبارات ---
+# pytest
+# httpx
